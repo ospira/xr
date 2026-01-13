@@ -41,6 +41,7 @@ export const load = (app) => {
     page.frontmatter = {
       title: page.model.name,
       nav: 0, // placeholder, will be set later. Defines the sorting order in the sidebar
+      // ⚠️ think i want to remove this
       sourcecode: page?.model?.sources?.[0]?.fileName ?? '',
     }
   })
